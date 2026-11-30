@@ -1,0 +1,1246 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dr. Subhash Jonwal – Cancer Specialist in Jaipur | Solace Cancer Clinic</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<!--
+==============================================================
+ SOLACE CANCER CLINIC WEBSITE - EASY EDIT GUIDE
+==============================================================
+ 1. IMAGES        : search for "HOW TO ADD YOUR PHOTO" (4 places). Each has steps written above it.
+ 2. COLOURS       : see ":root" inside the <style> part. Change the # codes there.
+                    --gold = accent colour, --navy = dark header/footer colour.
+ 3. PHONE NUMBER  : search "8104509296" and replace everywhere (also in the WhatsApp script at the bottom).
+ 4. ADDRESS       : search "Shastri Market" and edit in the Contact page and footer.
+ 5. DOCTOR DEGREES: search "Clinic team" on the About page and write degrees / registration number.
+ 6. PAGES         : Home, About, Services, Patient guide, Contact. Each page starts with a big comment.
+==============================================================
+-->
+
+<style>
+:root {
+  --bg:#faf7f1;
+  --bg2:#f1ebdf;
+  --ink:#14202b;
+  --mu:#5b6670;
+  --card:#fff;
+  --ln:#e2d9c6;
+  --gold:#b08d3c;
+  --gold2:#8a6d28;
+  --navy:#0f2233;
+  --navy2:#16324a;
+  --on:#f4efe4;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+
+@media (prefers-color-scheme:dark) {
+  :root:not([data-theme="light"]) {
+    --bg:#0b141d;
+    --bg2:#101c28;
+    --ink:#ece6d8;
+    --mu:#a3acb4;
+    --card:#13212e;
+    --ln:#26384a;
+    --gold:#d2ae5c;
+    --gold2:#d2ae5c;
+    --navy:#07101a;
+    --navy2:#0d1b29;
+    color-scheme:dark;
+  }
+}
+
+:root[data-theme="dark"] {
+  --bg:#0b141d;
+  --bg2:#101c28;
+  --ink:#ece6d8;
+  --mu:#a3acb4;
+  --card:#13212e;
+  --ln:#26384a;
+  --gold:#d2ae5c;
+  --gold2:#d2ae5c;
+  --navy:#07101a;
+  --navy2:#0d1b29;
+  color-scheme:dark;
+}
+
+html {
+  scroll-padding-top:env(safe-area-inset-top,0px);
+}
+
+* {
+  box-sizing:border-box;
+}
+
+body {
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font:16px/1.75 Inter,system-ui,sans-serif;
+}
+
+h1,h2,h3 {
+  font-family:"Cormorant Garamond",Georgia,serif;
+  line-height:1.12;
+  margin:0 0 .5em;
+  font-weight:600;
+}
+
+h1 {
+  font-size:clamp(2.4rem,5.5vw,4.2rem);
+}
+
+h2 {
+  font-size:clamp(1.8rem,3.4vw,2.6rem);
+}
+
+h3 {
+  font-size:1.4rem;
+}
+
+p {
+  margin:0 0 1em;
+  max-width:66ch;
+}
+
+a {
+  color:inherit;
+}
+
+.w {
+  max-width:1140px;
+  margin:0 auto;
+  padding:0 24px;
+}
+
+.eyebrow {
+  display:block;
+  font:600 .74rem Inter,sans-serif;
+  letter-spacing:.22em;
+  text-transform:uppercase;
+  color:var(--gold2);
+  margin-bottom:14px;
+}
+
+.rule {
+  width:56px;
+  height:2px;
+  background:var(--gold);
+  margin:0 0 22px;
+  border:0;
+}
+
+header {
+  position:sticky;
+  top:env(safe-area-inset-top,0px);
+  z-index:20;
+  background:var(--navy);
+  border-bottom:1px solid var(--gold);
+}
+
+body::before {
+  content:"";
+  position:fixed;
+  inset:0 0 auto;
+  height:env(safe-area-inset-top,0px);
+  z-index:19;
+  background:var(--navy);
+}
+
+.nav {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  padding:12px 24px;
+  flex-wrap:wrap;
+  max-width:1140px;
+  margin:0 auto;
+}
+
+.brand {
+  display:flex;
+  align-items:center;
+  gap:12px;
+  text-decoration:none;
+  color:var(--on);
+  font:600 1.25rem "Cormorant Garamond",serif;
+  line-height:1.1;
+}
+
+.brand small {
+  display:block;
+  font:500 .66rem Inter,sans-serif;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--gold);
+}
+
+.brand svg {
+  width:40px;
+  height:40px;
+}
+
+nav {
+  display:flex;
+  gap:2px;
+  flex-wrap:wrap;
+}
+
+nav a {
+  padding:8px 14px;
+  text-decoration:none;
+  font-size:.82rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:#cfd6db;
+  border-bottom:2px solid transparent;
+}
+
+nav a:hover {
+  color:#fff;
+}
+
+nav a.on {
+  color:var(--gold);
+  border-bottom-color:var(--gold);
+}
+
+a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible {
+  outline:3px solid var(--gold);
+  outline-offset:2px;
+}
+
+.btn {
+  display:inline-block;
+  padding:14px 30px;
+  background:var(--gold);
+  color:#101820;
+  font:600 .82rem Inter,sans-serif;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  text-decoration:none;
+  border:2px solid var(--gold);
+  cursor:pointer;
+}
+
+.btn:hover {
+  background:transparent;
+  color:var(--gold);
+}
+
+.btn.alt {
+  background:transparent;
+  color:inherit;
+  border-color:currentColor;
+}
+
+.btn.alt:hover {
+  color:var(--gold);
+}
+
+.hero {
+  background:linear-gradient(135deg,var(--navy),var(--navy2));
+  color:var(--on);
+  padding:84px 0;
+}
+
+.hero .w {
+  display:grid;
+  grid-template-columns:1.1fr .9fr;
+  gap:56px;
+  align-items:center;
+}
+
+.hero p {
+  font-size:1.1rem;
+  color:#c4ccd2;
+}
+
+.hero h1 {
+  color:#fff;
+}
+
+.row {
+  display:flex;
+  gap:14px;
+  flex-wrap:wrap;
+  margin-top:28px;
+}
+
+.stats {
+  display:flex;
+  gap:40px;
+  flex-wrap:wrap;
+  margin-top:40px;
+  padding-top:26px;
+  border-top:1px solid #ffffff26;
+}
+
+.stats b {
+  display:block;
+  font:600 2.4rem "Cormorant Garamond",serif;
+  color:var(--gold);
+}
+
+.stats span {
+  font-size:.78rem;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:#aab4bb;
+}
+
+figure {
+  margin:0;
+}
+
+.img {
+  position:relative;
+  border:1px solid var(--gold);
+  padding:10px;
+  background:transparent;
+}
+
+.img svg {
+  display:block;
+  width:100%;
+  height:auto;
+}
+
+.img figcaption {
+  font-size:.72rem;
+  letter-spacing:.14em;
+  text-transform:uppercase;
+  color:var(--mu);
+  padding:10px 2px 0;
+}
+
+.hero .img figcaption {
+  color:#aab4bb;
+}
+
+.pg {
+  display:none;
+}
+
+.pg.on {
+  display:block;
+}
+
+section {
+  padding:84px 0;
+}
+
+section.alt {
+  background:var(--bg2);
+}
+
+.grid {
+  display:grid;
+  gap:22px;
+  grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+  margin-top:28px;
+}
+
+.card {
+  background:var(--card);
+  border:1px solid var(--ln);
+  border-top:3px solid var(--gold);
+  padding:28px;
+}
+
+.card p {
+  color:var(--mu);
+  margin:0;
+  font-size:.97rem;
+}
+
+.split {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:56px;
+  align-items:center;
+}
+
+.split.top {
+  align-items:start;
+}
+
+.pill {
+  display:inline-block;
+  padding:5px 14px;
+  border:1px solid var(--gold);
+  font-size:.8rem;
+  margin:3px 3px 3px 0;
+  color:var(--ink);
+}
+
+.steps {
+  counter-reset:s;
+  display:grid;
+  gap:14px;
+}
+
+.steps div {
+  counter-increment:s;
+  padding:20px 22px 20px 78px;
+  position:relative;
+  background:var(--card);
+  border:1px solid var(--ln);
+}
+
+.steps div::before {
+  content:"0" counter(s);
+  position:absolute;
+  left:20px;
+  top:14px;
+  font:600 2rem "Cormorant Garamond",serif;
+  color:var(--gold);
+}
+
+.steps h3 {
+  margin:0 0 4px;
+  font-size:1.2rem;
+}
+
+.steps p {
+  margin:0;
+  color:var(--mu);
+  font-size:.95rem;
+}
+
+details {
+  background:var(--card);
+  border:1px solid var(--ln);
+  padding:16px 22px;
+  margin-bottom:10px;
+}
+
+summary {
+  cursor:pointer;
+  font-weight:600;
+}
+
+details p {
+  margin:10px 0 0;
+  color:var(--mu);
+}
+
+.quote {
+  border-left:3px solid var(--gold);
+  padding:6px 0 6px 24px;
+  font:italic 500 1.5rem/1.4 "Cormorant Garamond",serif;
+  max-width:60ch;
+}
+
+.band {
+  background:var(--navy);
+  color:var(--on);
+  text-align:center;
+  padding:76px 0;
+  border-top:1px solid var(--gold);
+}
+
+.band h2 {
+  color:#fff;
+}
+
+.band p {
+  margin-inline:auto;
+  color:#c4ccd2;
+}
+
+.ph {
+  padding:68px 0 54px;
+  background:var(--navy);
+  color:var(--on);
+  border-bottom:1px solid var(--gold);
+}
+
+.ph h1 {
+  color:#fff;
+}
+
+.ph p {
+  font-size:1.1rem;
+  color:#c4ccd2;
+  margin:0;
+}
+
+input,textarea {
+  width:100%;
+  padding:13px 14px;
+  border:1px solid var(--ln);
+  background:var(--card);
+  color:var(--ink);
+  font:inherit;
+  margin-bottom:14px;
+}
+
+label {
+  font-weight:500;
+  font-size:.85rem;
+  letter-spacing:.04em;
+}
+
+.note {
+  font-size:.85rem;
+  color:var(--mu);
+}
+
+footer {
+  background:var(--navy);
+  color:#c4ccd2;
+  padding:56px 0 30px;
+  font-size:.92rem;
+  border-top:1px solid var(--gold);
+}
+
+footer .grid {
+  margin:0 0 24px;
+}
+
+footer a {
+  text-decoration:none;
+}
+
+footer h3 {
+  color:var(--gold);
+  font-size:1.2rem;
+}
+
+.fab {
+  position:fixed;
+  right:16px;
+  bottom:calc(16px + env(safe-area-inset-bottom,0px));
+  z-index:30;
+  background:var(--gold);
+  color:#101820;
+  padding:13px 22px;
+  font:600 .8rem Inter,sans-serif;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  text-decoration:none;
+  box-shadow:0 6px 20px #0005;
+}
+
+@media(max-width:800px) {
+  .hero .w,.split {
+    grid-template-columns:1fr;
+    gap:34px;
+  }
+  .hero {
+    padding:56px 0;
+  }
+  section {
+    padding:56px 0;
+  }
+  nav a {
+    padding:8px 9px;
+    font-size:.74rem;
+  }
+}
+
+</style>
+</head><body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="mark" viewBox="0 0 100 100"><path d="M38 6h24v32h32v24H62v32H38V62H6V38h32z" fill="none" stroke="#b08d3c" stroke-width="5" stroke-linejoin="round"/><path d="M50 30c-14 6-16 22-6 36l14 20" fill="none" stroke="#d4a0b4" stroke-width="8" stroke-linecap="round"/><path d="M50 30c14 6 14 20 6 32L40 86" fill="none" stroke="#7fb0cf" stroke-width="8" stroke-linecap="round"/></symbol>
+<symbol id="ribbon" viewBox="0 0 200 240"><g fill="none" stroke-width="20" stroke-linecap="round"><path d="M100 50C44 50 54 112 100 150L148 212" stroke="#d4a0b4"/><path d="M100 50c56 0 46 62 0 100L52 212" stroke="#7fb0cf"/></g></symbol>
+</defs></svg>
+<header><div class="nav">
+<a class="brand" href="#home">
+<svg aria-hidden="true"><use href="#mark"/></svg><span>Dr. Subhash Jonwal<small>Solace Cancer Clinic</small></span></a>
+<nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#guide">Patient guide</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+
+
+<!-- ============================================================
+     HOME PAGE  (starts here)
+     ============================================================ -->
+<div class="pg" id="p-home">
+<div class="hero">
+<div class="w"><div>
+<span class="eyebrow">Medical Oncologist · Jaipur</span>
+<h1>Cancer care that treats you as a person first.</h1>
+<p>Dr. Subhash Jonwal is a medical oncologist in Jaipur. At Solace Cancer Clinic in Adarsh Nagar you get a clear diagnosis, an honest plan, and a doctor who explains every step in plain language.</p>
+<div class="row">
+<a class="btn" href="#contact">Book a consultation</a>
+<a class="btn alt" href="tel:+918104509296">Call 081045 09296</a>
+</div>
+<div class="stats"><div><b>5.0</b><span>Google rating</span>
+</div><div><b>86</b><span>Patient reviews</span>
+</div><div><b>1:1</b><span>Doctor-led care</span>
+</div>
+</div>
+</div>
+<figure class="img">
+    <img src="doctor.webp" alt="Dr. Jonwal / Clinic Photo" style="width:100%; height:auto; display:block;">
+    <figcaption>Dr. Jonwal’s portrait</figcaption>
+</figure>
+</div>
+</div>
+
+<section>
+<div class="w"><span class="eyebrow">Our approach</span>
+<h2>How we care for you</h2>
+<hr class="rule">
+<p>A cancer diagnosis raises many questions at once. Our approach is built around answering them calmly, one at a time, with you and your family in the room.</p>
+<div class="grid">
+<div class="card">
+<h3>Clear diagnosis</h3>
+<p>We review your reports, order only the tests that change decisions, and explain what the results mean for you.</p>
+</div>
+<div class="card">
+<h3>Personal treatment plan</h3>
+<p>Chemotherapy, targeted therapy, immunotherapy and supportive care matched to your cancer type, stage, age and health.</p>
+</div>
+<div class="card">
+<h3>Comfort throughout</h3>
+<p>Side effects are planned for, not left to chance. Pain, nausea, fatigue and nutrition are part of every visit.</p>
+</div>
+<div class="card">
+<h3>Close follow-up</h3>
+<p>Regular check-ups, scans and a direct line to the clinic so small worries do not become big ones.</p>
+</div>
+<div class="card">
+<h3>Family included</h3>
+<p>Caregivers get guidance too: what to expect, what to watch for and how to help at home.</p>
+</div>
+<div class="card">
+<h3>Local and accessible</h3>
+<p>A neighbourhood clinic in Adarsh Nagar with evening hours, so treatment fits around work and family.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w split">
+
+    
+<figure class="img">
+<img src="consultant.jpg" alt="Doctor and patient consultation photo" style="width:100%; height:auto; display:block;"><figcaption>Unhurried, one-to-one consultations</figcaption>
+</figure>
+<div><span class="eyebrow">Why Solace</span>
+<h2>Why patients in Jaipur choose us</h2>
+<hr class="rule">
+<p>Our Google profile carries a perfect 5.0 rating across 86 reviews. We take that as a responsibility: it reflects time given to questions, plain explanations and calls returned.</p>
+<p>Every treatment decision is explained with its benefits, its risks and the alternatives. You decide with full information, and you can ask for a second look at any point.</p>
+<a class="btn" href="#about">Meet Dr. Jonwal</a>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w split top"><div><span class="eyebrow">Your journey</span>
+<h2>Five steps, one doctor</h2>
+<hr class="rule">
+<p>Most journeys follow a similar rhythm. At every cycle we check blood counts, side effects and how you feel before going ahead.</p>
+</div>
+<div class="steps"><div>
+<h3>Consult</h3>
+<p>Share your history and reports. We listen before we advise.</p>
+</div><div>
+<h3>Confirm</h3>
+<p>Tests and scans to establish the type and stage.</p>
+</div><div>
+<h3>Plan</h3>
+<p>A written plan with costs and timelines discussed openly.</p>
+</div><div>
+<h3>Treat and support</h3>
+<p>Treatment with side-effect care built in.</p>
+</div><div>
+<h3>Follow up</h3>
+<p>Monitoring and survivorship care after treatment ends.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w"><span class="eyebrow">Specialities</span>
+<h2>Cancers we diagnose and treat</h2>
+<hr class="rule">
+<div class="grid">
+<div class="card">
+<h3>Breast cancer</h3>
+<p>Hormone, HER2 and genetic testing guide chemotherapy, targeted and hormonal treatment.</p>
+</div>
+<div class="card">
+<h3>Lung cancer</h3>
+<p>Biopsy and mutation testing decide between targeted therapy, immunotherapy and chemotherapy.</p>
+</div>
+<div class="card">
+<h3>Colon and rectal cancer</h3>
+<p>Staging, chemotherapy before or after surgery, and regular surveillance.</p>
+</div>
+<div class="card">
+<h3>Oral and head-neck cancer</h3>
+<p>Highly treatable when found early, with surgery and radiation teams.</p>
+</div>
+<div class="card">
+<h3>Cervical and ovarian cancer</h3>
+<p>Combined plans with gynaecologic surgeons, with attention to fertility and recovery.</p>
+</div>
+<div class="card">
+<h3>Blood cancers</h3>
+<p>Lymphoma, leukaemia and myeloma: careful evaluation and scheduled treatment.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w split"><div><span class="eyebrow">Early detection</span>
+<h2>Why early detection changes everything</h2>
+<hr class="rule">
+<p>Cancers found early are usually easier to treat, need less intensive therapy and have far better outcomes. Yet many people wait months because symptoms seem minor, or because they fear the answer.</p>
+<p>Waiting does not make a lump smaller. A single consultation can either put your mind at rest or start treatment at the best possible time.</p>
+<p>If you have a family history of cancer, tell us. Screening can begin earlier, and we can advise relatives too.</p>
+</div>
+<!-- ******************************************************
+     HOME PAGE - IMAGE 3 (clinic building photo)
+     HOW TO ADD YOUR PHOTO:
+     1. Put your photo file (example: doctor.jpg) in the same folder as this HTML file.
+     2. Delete the whole <svg> ... </svg> block below (that is the temporary drawing).
+     3. In its place write:  <img src="doctor.jpg" alt="Photo of Solace Cancer Clinic" style="width:100%;height:auto;display:block">
+     Recommended size: 960 x 720 px.
+     ****************************************************** -->
+<figure class="img">
+<figcaption>Solace Cancer Clinic, Adarsh Nagar</figcaption>
+  <img src="clinic.webp" alt="Photo of Solace Cancer Clinic" style="width:100%;height:auto;display:block">
+</figure>
+</div>
+</section>
+
+<section class="alt">
+<div class="w"><span class="eyebrow">Our promise</span>
+<h2>Our commitments to every patient</h2>
+<hr class="rule">
+<div class="grid">
+<div class="card">
+<h3>Time for your questions</h3>
+<p>Consultations are not rushed. Write your questions down and we will answer all of them.</p>
+</div>
+<div class="card">
+<h3>Costs discussed upfront</h3>
+<p>You will know the likely cost of tests and treatment before you commit.</p>
+</div>
+<div class="card">
+<h3>Your records, your right</h3>
+<p>You receive copies of reports and a written summary, so you can seek another opinion any time.</p>
+</div>
+<div class="card">
+<h3>Privacy</h3>
+<p>Your diagnosis is shared only with the people you choose.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w"><span class="eyebrow">FAQ</span>
+<h2>Common questions</h2>
+<hr class="rule">
+<details>
+<summary>When should I see an oncologist?</summary>
+<p>When a doctor suspects cancer, when a biopsy or scan is abnormal, or when symptoms such as unexplained weight loss, a persistent lump, bleeding or a long-lasting cough do not settle.</p>
+</details>
+<details>
+<summary>Do I need a referral?</summary>
+<p>No. You can book directly. Please bring previous reports, scans, biopsy slides and a list of current medicines.</p>
+</details>
+<details>
+<summary>Can I get a second opinion here?</summary>
+<p>Yes. Many patients come to review a diagnosis or plan they have already been given.</p>
+</details>
+</div>
+</section>
+<div class="band">
+<div class="w">
+<h2>Questions about a diagnosis? Talk to us first.</h2>
+<p>Early, honest answers lower anxiety and improve decisions.</p>
+<a class="btn" href="#contact">Plan your visit</a>
+</div>
+</div>
+</div>
+
+
+<!-- ============================================================
+     ABOUT PAGE  (starts here)
+     ============================================================ -->
+<div class="pg" id="p-about">
+<div class="ph">
+<div class="w"><span class="eyebrow">About</span>
+<h1>Dr. Subhash Jonwal</h1>
+<p>A medical oncologist whose practice rests on listening, explaining and following through.</p>
+</div>
+</div>
+
+<section>
+<div class="w split">
+<!-- ******************************************************
+     ABOUT PAGE - IMAGE 4 (doctor portrait)
+     HOW TO ADD YOUR PHOTO:
+     1. Put your photo file (example: doctor.jpg) in the same folder as this HTML file.
+     2. Delete the whole <svg> ... </svg> block below (that is the temporary drawing).
+     3. In its place write:  <img src="doctor.jpg" alt="Portrait of Dr. Subhash Jonwal" style="width:100%;height:auto;display:block">
+     Recommended size: 840 x 960 px (portrait).
+     ****************************************************** -->
+<figure class="img">
+<figcaption>Portrait of Dr. Subhash Jonwal</figcaption>
+<img src="doctor.webp" alt="Portrait of Dr. Subhash Jonwal" style="width:100%;height:auto;display:block">
+</figure>
+<div><span class="eyebrow">The doctor</span>
+<h2>A doctor who explains before he prescribes</h2>
+<hr class="rule">
+<p>Dr. Subhash Jonwal treats adults with cancer at Solace Cancer Clinic in Jaipur. As a medical oncologist he manages cancer with medicines: chemotherapy, targeted therapy, hormonal therapy and immunotherapy, and coordinates with surgeons and radiation oncologists when your plan needs them.</p>
+<p>Patients describe a consistent pattern: time for questions, simple language, and a plan they can follow.</p>
+<p class="note">Clinic team: add Dr. Jonwal’s degrees, registration number, training institutions and years of experience here before launch.</p>
+<p><span class="pill">Breast</span><span class="pill">Lung</span><span class="pill">Colorectal</span><span class="pill">Oral and head-neck</span><span class="pill">Cervical and ovarian</span><span class="pill">Prostate</span><span class="pill">Blood cancers</span><span class="pill">Stomach and liver</span></p>
+<p>Consultations in Hindi and English.</p>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w"><span class="eyebrow">Values</span>
+<h2>Our philosophy</h2>
+<hr class="rule">
+<div class="grid">
+<div class="card">
+<h3>Honesty</h3>
+<p>You hear the facts about your condition, including outcomes and limits, delivered with care and at your pace.</p>
+</div>
+<div class="card">
+<h3>Evidence</h3>
+<p>Treatments follow established guidelines. We recommend what is proven to help, and say so when something is not.</p>
+</div>
+<div class="card">
+<h3>Dignity</h3>
+<p>Quality of life matters as much as length of life. Comfort, privacy and respect shape every visit.</p>
+</div>
+<div class="card">
+<h3>Partnership</h3>
+<p>You and your family are part of the team. Decisions are made together.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w">
+<p class="quote">Solace means comfort in a hard season. That is what we aim to give every patient who walks in.</p>
+</div>
+</section>
+
+<section class="alt">
+<div class="w split"><div><span class="eyebrow">The clinic</span>
+<h2>About Solace Cancer Clinic</h2>
+<hr class="rule">
+<p>Solace sits in Shastri Market, Bees Dukan, Adarsh Nagar: a calm space for consultation, counselling and follow-up care.</p>
+<p>The logo carries our idea. The cross stands for healing, the leaves for growth and recovery, and the pink and blue ribbon with joined hands for patients and doctors facing cancer together.</p>
+</div>
+<div><span class="eyebrow">Consultation</span>
+<h2>How a visit works</h2>
+<hr class="rule">
+<div class="steps"><div>
+<h3>We listen</h3>
+<p>You tell your story in your own words. Nothing is assumed.</p>
+</div><div>
+<h3>We examine and review</h3>
+<p>A careful examination and a line-by-line review of your reports.</p>
+</div><div>
+<h3>We present options</h3>
+<p>Benefits, side effects, duration and cost, with our recommendation.</p>
+</div><div>
+<h3>You decide</h3>
+<p>Take time, discuss with family, come back with questions.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w split top"><div>
+<h2>Treating the person, not just the tumour</h2>
+<hr class="rule">
+<p>Cancer affects sleep, appetite, work, relationships and mood. We ask about these on every visit because they shape how well treatment goes. Caregivers carry a heavy load too, so we make space for their concerns.</p>
+</div><div>
+<h2>Working with other specialists</h2>
+<hr class="rule">
+<p>Dr. Jonwal works with surgical and radiation oncologists, pathologists, radiologists, palliative care physicians, dietitians and counsellors across Jaipur. You always have one point of contact: the clinic.</p>
+</div>
+</div>
+</section>
+</div>
+
+
+<!-- ============================================================
+     SERVICES PAGE  (starts here)
+     ============================================================ -->
+<div class="pg" id="p-services">
+<div class="ph">
+<div class="w"><span class="eyebrow">Services</span>
+<h1>Complete oncology care</h1>
+<p>From the first suspicion to long-term follow-up, in one clinic.</p>
+</div>
+</div>
+
+<section>
+<div class="w"><span class="eyebrow">Step one</span>
+<h2>Diagnosis and planning</h2>
+<hr class="rule">
+<div class="grid">
+<div class="card">
+<h3>Cancer consultation</h3>
+<p>Review of symptoms, history and reports, examination, and a clear discussion of next steps.</p>
+</div>
+<div class="card">
+<h3>Diagnostic work-up</h3>
+<p>Guidance on biopsy, imaging, blood and molecular tests so each test has a reason.</p>
+</div>
+<div class="card">
+<h3>Staging and coordination</h3>
+<p>Accurate staging and coordination with surgeons and radiation oncologists.</p>
+</div>
+<div class="card">
+<h3>Second opinion</h3>
+<p>An independent review of your diagnosis and plan, with a written summary.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w"><span class="eyebrow">Step two</span>
+<h2>Treatment</h2>
+<hr class="rule">
+<div class="grid">
+<div class="card">
+<h3>Chemotherapy</h3>
+<p>Planned dosing, pre-medication and monitoring to keep treatment effective and tolerable.</p>
+</div>
+<div class="card">
+<h3>Targeted therapy</h3>
+<p>Medicines aimed at specific changes in the cancer, chosen after the right tests.</p>
+</div>
+<div class="card">
+<h3>Immunotherapy</h3>
+<p>Helps the immune system recognise cancer, where evidence supports its use.</p>
+</div>
+<div class="card">
+<h3>Hormonal therapy</h3>
+<p>For hormone-sensitive cancers such as some breast and prostate cancers.</p>
+</div>
+<div class="card">
+<h3>Multimodality care</h3>
+<p>Chemotherapy alongside surgery or radiation, sequenced for the best result.</p>
+</div>
+<div class="card">
+<h3>Blood cancer care</h3>
+<p>Evaluation and planning for lymphoma, leukaemia and myeloma.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w"><span class="eyebrow">Step three</span>
+<h2>Supportive and long-term care</h2>
+<hr class="rule">
+<div class="grid">
+<div class="card">
+<h3>Side-effect management</h3>
+<p>Prevention and treatment of nausea, low counts, mouth sores, neuropathy and fatigue.</p>
+</div>
+<div class="card">
+<h3>Pain and palliative care</h3>
+<p>Relief at any stage, alongside treatment or on its own.</p>
+</div>
+<div class="card">
+<h3>Nutrition guidance</h3>
+<p>Practical eating advice before, during and after treatment.</p>
+</div>
+<div class="card">
+<h3>Counselling</h3>
+<p>Support for the emotional weight of illness, for patients and caregivers.</p>
+</div>
+<div class="card">
+<h3>Survivorship follow-up</h3>
+<p>Scheduled check-ups and scans to catch recurrence early.</p>
+</div>
+<div class="card">
+<h3>Preventive advice</h3>
+<p>Risk assessment and screening guidance for families with a cancer history.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w split top"><div><span class="eyebrow">Method</span>
+<h2>How treatment is chosen</h2>
+<hr class="rule">
+<p>Treatment follows from the cancer type, stage, tumour markers, your age, other illnesses, preferences and what you can practically manage. We follow recognised guidelines and tell you honestly when evidence is limited.</p>
+<p>The goal is always stated clearly: cure, long-term control, or comfort.</p>
+</div>
+<div><span class="eyebrow">Cost</span>
+<h2>Transparent about cost</h2>
+<hr class="rule">
+<p>We discuss approximate costs of tests, medicines and cycles early, and explore generic or biosimilar options and insurance or scheme paperwork where they apply. A plan you can sustain is better than one that cannot be completed.</p>
+</div>
+</div>
+</section>
+<div class="band">
+<div class="w">
+<h2>Not sure which service you need?</h2>
+<p>Start with a consultation. We will map the path from there.</p>
+<a class="btn" href="#contact">Contact the clinic</a>
+</div>
+</div>
+</div>
+
+
+<!-- ============================================================
+     PATIENT GUIDE PAGE  (starts here)
+     ============================================================ -->
+<div class="pg" id="p-guide">
+<div class="ph">
+<div class="w"><span class="eyebrow">Patient guide</span>
+<h1>Know what to expect</h1>
+<p>What to bring, what to ask and how to look after yourself.</p>
+</div>
+</div>
+
+<section>
+<div class="w split top"><div>
+<h2>Your first visit</h2>
+<hr class="rule">
+<div class="steps">
+<div>
+<h3>Gather records</h3>
+<p>Biopsy and scan reports, blood tests, discharge summaries and current medicines.</p>
+</div>
+<div>
+<h3>Bring a companion</h3>
+<p>A family member helps remember details and ask questions.</p>
+</div>
+<div>
+<h3>Consultation</h3>
+<p>We review history, examine you and explain findings in plain language.</p>
+</div>
+<div>
+<h3>Agree the next step</h3>
+<p>Tests, treatment or a watchful plan, with timing and cost discussed.</p>
+</div>
+</div>
+</div>
+<div>
+<h2>Questions to ask any oncologist</h2>
+<hr class="rule">
+<p>What type and stage is my cancer? What is the goal of treatment? What are my options? What side effects should I expect? How will we know it is working? Who do I call if something goes wrong?</p>
+<h2 style="margin-top:30px">Warning signs worth checking</h2>
+<p>A lump or thickening, unexplained weight loss, ongoing fever or night sweats, blood in stool or urine, a sore that does not heal, hoarseness or cough lasting weeks, and difficulty swallowing. These are often not cancer, but deserve prompt evaluation.</p>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w split top"><div>
+<h2>During treatment: practical tips</h2>
+<hr class="rule">
+<p><b>Eat little and often.</b> Small protein-rich meals such as dal, eggs, curd or paneer are easier than large ones.</p>
+<p><b>Protect against infection.</b> Wash hands, eat freshly cooked food, avoid crowds when counts are low.</p>
+<p><b>Keep moving.</b> Gentle walks reduce fatigue and lift mood.</p>
+<p><b>Track symptoms.</b> A small notebook of temperature, appetite, pain and sleep helps us adjust treatment.</p>
+</div>
+<div>
+<h2>Call the clinic the same day if you have</h2>
+<hr class="rule">
+<p>A fever of 100.4°F (38°C) or above, shaking chills, uncontrolled vomiting or diarrhoea, bleeding or new bruising, severe pain, trouble breathing, a red or swollen injection site, or confusion. For anything life-threatening, go to the nearest hospital emergency first.</p>
+</div>
+</div>
+</section>
+
+<section>
+<div class="w"><span class="eyebrow">Facts</span>
+<h2>Myths and facts</h2>
+<hr class="rule">
+<div class="grid">
+<div class="card">
+<h3>“Cancer is always fatal.”</h3>
+<p>Many cancers are curable, especially when found early. Others can be controlled for years.</p>
+</div>
+<div class="card">
+<h3>“Surgery spreads cancer.”</h3>
+<p>Surgery does not cause spread. Delaying treatment is the real risk.</p>
+</div>
+<div class="card">
+<h3>“Cancer is contagious.”</h3>
+<p>You cannot catch cancer from touching or caring for someone who has it.</p>
+</div>
+<div class="card">
+<h3>“Herbs can replace treatment.”</h3>
+<p>None replace proven treatment, and some interfere with chemotherapy. Tell us everything you take.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w"><span class="eyebrow">FAQ</span>
+<h2>Frequently asked questions</h2>
+<hr class="rule">
+<details>
+<summary>Is chemotherapy always painful or debilitating?</summary>
+<p>Not always. Modern anti-nausea medicines and supportive care make many regimens far easier than people fear.</p>
+</details>
+<details>
+<summary>Can I continue working during treatment?</summary>
+<p>Many patients can, sometimes with adjusted hours. We advise based on your regimen.</p>
+</details>
+<details>
+<summary>How often will I need follow-up?</summary>
+<p>During treatment, before each cycle or as advised. After treatment, every few months at first, then less often.</p>
+</details>
+<details>
+<summary>Will my family be involved?</summary>
+<p>If you wish, yes. Families are welcome in consultations.</p>
+</details>
+<details>
+<summary>Is this website medical advice?</summary>
+<p>No. It is general information. Only a consultation can assess your situation.</p>
+</details>
+</div>
+</section>
+
+<section>
+<div class="w split top"><div>
+<h2>After treatment: living well</h2>
+<hr class="rule">
+<p>Tiredness, memory fog, numbness and worry about recurrence are common and usually improve. We schedule check-ups and scans and help you return to work and routine at your own pace.</p>
+</div><div>
+<h2>Reducing your risk</h2>
+<hr class="rule">
+<p>Avoid tobacco in all forms, limit alcohol, keep a healthy weight, stay active, eat plenty of vegetables and fruit, and get HPV and hepatitis B vaccinations. Take part in screening for breast, cervical, oral and colorectal cancers as advised.</p>
+</div>
+</div>
+</section>
+</div>
+
+
+<!-- ============================================================
+     CONTACT PAGE  (starts here)
+     ============================================================ -->
+<div class="pg" id="p-contact">
+<div class="ph">
+<div class="w"><span class="eyebrow">Contact</span>
+<h1>Contact and visit</h1>
+<p>Call, message or walk in. Evening hours until 8:30 pm.</p>
+</div>
+</div>
+
+<section>
+<div class="w split top"><div>
+<h2>Solace Cancer Clinic</h2>
+<hr class="rule">
+<p><b>Address</b><br>Shop No. 22, 23, Shastri Market, Gurunanak Pura, Bees Dukan, Adarsh Nagar, Jaipur, Rajasthan 302004</p>
+<p><b>Phone</b><br><a href="tel:+918104509296">081045 09296</a></p>
+<p><b>Hours</b><br>Open until 8:30 pm. Please call to confirm your day and time.</p>
+<div class="row" style="margin-top:0">
+<a class="btn" href="https://www.google.com/maps/search/?api=1&query=Dr.+Subhash+Jonwal+Cancer+Specialist+Adarsh+Nagar+Jaipur" target="_blank" rel="noopener">Get directions</a>
+<a class="btn alt" href="https://www.google.com/search?q=Dr.+Subhash+Jonwal+Jaipur+reviews" target="_blank" rel="noopener">Google reviews</a>
+</div>
+</div>
+<div>
+<h2>Request an appointment</h2>
+<hr class="rule">
+<label for="n">Your name</label>
+<input id="n" autocomplete="name">
+<label for="t">Phone number</label>
+<input id="t" type="tel" autocomplete="tel">
+<label for="m">Briefly, how can we help?</label>
+<textarea id="m" rows="4"></textarea>
+<button class="btn" id="send" type="button">Send on WhatsApp</button>
+<p class="note" style="margin-top:12px">This opens WhatsApp with your message ready to send. For emergencies, go to the nearest hospital.</p>
+</div>
+</div>
+</section>
+
+<section class="alt">
+<div class="w split top"><div>
+<h2>Planning your visit</h2>
+<hr class="rule">
+<div class="steps"><div>
+<h3>Call to confirm</h3>
+<p>Phone 081045 09296 so we can set aside enough time.</p>
+</div><div>
+<h3>Collect documents</h3>
+<p>Reports, scans, biopsy slides, prescriptions and an ID.</p>
+</div><div>
+<h3>Bring someone</h3>
+<p>A family member can listen, take notes and support you.</p>
+</div><div>
+<h3>Write your questions</h3>
+<p>We will go through them all.</p>
+</div>
+</div>
+</div>
+<div>
+<h2>Visiting from out of town?</h2>
+<hr class="rule">
+<p>Many patients travel to Jaipur. Send your reports on WhatsApp so we can review them first, and ask us to plan tests and consultation on the same trip.</p>
+<details>
+<summary>How soon can I get an appointment?</summary>
+<p>We try to see new patients quickly, especially a fresh diagnosis. Call and tell us how urgent it is.</p>
+</details>
+<details>
+<summary>What if I have an emergency during treatment?</summary>
+<p>Call the clinic first for guidance. If life is at risk, go to the nearest hospital emergency immediately.</p>
+</details>
+</div>
+</div>
+</section>
+</div>
+</main>
+<a class="fab" href="tel:+918104509296">Call now</a>
+<footer>
+<div class="w">
+<div class="grid">
+<div>
+<h3>Solace Cancer Clinic</h3>
+<p>Dr. Subhash Jonwal, medical oncologist. Compassionate, evidence-based cancer care in Jaipur.</p>
+</div>
+<div>
+<h3>Pages</h3>
+<p><a href="#home">Home</a><br><a href="#about">About</a><br><a href="#services">Services</a><br><a href="#guide">Patient guide</a><br><a href="#contact">Contact</a></p>
+</div>
+<div>
+<h3>Find us</h3>
+<p>Shastri Market, Bees Dukan, Adarsh Nagar, Jaipur 302004<br><a href="tel:+918104509296">081045 09296</a></p>
+</div>
+</div>
+<p class="note" style="color:#a3acb4">© 2026 Solace Cancer Clinic. Information on this site is general and not a substitute for medical advice.</p>
+</div></footer>
+
+<script>
+// List of page names. Must match the page ids (p-home, p-about ...)
+var T=["home","about","services","guide","contact"];
+
+// Shows only the page chosen in the menu
+function go(){var h=(location.hash||"#home").slice(1);if(T.indexOf(h)<0)h="home";
+T.forEach(function(t){document.getElementById("p-"+t).classList.toggle("on",t===h)});
+document.querySelectorAll("#nav a").forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+h)});
+window.scrollTo(0,0)}
+window.addEventListener("hashchange",go);go();
+
+// "Send on WhatsApp" button on the Contact page
+document.getElementById("send").onclick=function(){
+var t="Hello, I would like to book a consultation.\nName: "+document.getElementById("n").value+"\nPhone: "+document.getElementById("t").value+"\n"+document.getElementById("m").value;
+window.open("https://wa.me/918104509296?text="+encodeURIComponent(t),"_blank","noopener")};</script></body></html>
